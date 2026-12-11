@@ -4,25 +4,28 @@ A version of [StentorCam](https://github.com/E-Lab-SFSU/StentorCam) that makes u
 
 **Working title:** `{WORKING_TITLE}`
 
-**Problem (one paragraph):** `{PROBLEM_ONE_PARAGRAPH}`
-
-**Aims:** `{AIMS}`
+**Near-term aim:** System log and health monitoring (temps, uptime, easy lifts). See [Project Goals](Project-Goals).
 
 ## Contacts
 
-See [Contacts and Roles](Contacts-and-Roles). Short list: `{CONTACTS}`
+See [Contacts and Roles](Contacts-and-Roles). Team: Kevin Son Le, Nehemiah Nishi Setiawan, Brent Thorne.
+
+Coordination: Microsoft Teams (see [How We Work](How-We-Work)).
 
 ## Standing meetings
 
 | When | Where | Notes |
 |------|-------|-------|
-| `{MEETING_CADENCE}` | `{MEETING_LOCATION}` | `{MEETING_NOTES}` |
+| Tuesday 1:00pm | Lab (in person) | Primary standing meeting |
+| Thursday 1:00pm | Lab (in person) | As needed |
+| Friday 2:00pm | Zoom | Combined RoboCam meeting with Ray and other teams |
 
 ## Key pages
 
 - [Project Goals](Project-Goals)
 - [Contacts and Roles](Contacts-and-Roles)
 - [Timeline](Timeline)
+- [Bringup](Bringup)
 - [Meeting Notes](Meeting-Notes)
 - [How We Work](How-We-Work)
 

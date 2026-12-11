@@ -1,0 +1,25 @@
+# Bringup
+
+Growing list of basic instrument bringup work. Enumerated from team chat and [meeting notes](Meeting-Notes). Fill **Effort** in Tuesday/Thursday sessions within the ~5 h/member/week capacity — leave `{TBD}` rather than invent hours.
+
+| Item | Area | Source | Status | Effort | Notes |
+|------|------|--------|--------|--------|-------|
+| System log and health monitoring | Software | Team chat | Near-term goal | `{TBD}` | Temps (bed/head, Pi, camera presumed), uptime, easy lifts; see [Project Goals](Project-Goals) |
+| Objective lens | Optics / hardware | Meeting 10 Dec; team chat | Needed | `{TBD}` | Without lens, camera cannot resolve an image |
+| Lighting | Optics / hardware | Meeting 8 Dec; team chat | Inventory started | `{TBD}` | Assorted LEDs, deep-red LEDs, LED driver PSUs cataloged |
+| Camera / lighting mounts | Hardware / design | Meetings 8 & 10 Dec; team chat | Redesign needed | `{TBD}` | Flats-based / modular mount; longer filter mount; swap filters, lenses, gratings, polarizers |
+| Camera power supply (12V 3A) | Power | Meeting 10 Dec; team chat | Needed | `{TBD}` | Replace current 2A supply |
+| Power strip | Power / lab | Team chat | Needed | `{TBD}` | |
+| Powered USB hub | Power | Meeting 10 Dec; team chat | Needed | `{TBD}` | Stable bus power for peripherals |
+| Z-axis limit switch | Hardware | Meeting 8 Dec | Needed | `{TBD}` | Physical hard stop after nozzle/limit removal |
+| Camera control | Software | Team chat | Needed | `{TBD}` | |
+| Image processing | Software | Team chat | Needed | `{TBD}` | |
+| Gantry control | Software / motion | Team chat | Needed | `{TBD}` | Pi reaches Sovol SV08; fuller control TBD |
+| Sovol SV08 idle-crash triage | Hardware / reliability | Meetings 8 & 10 Dec | Open | `{TBD}` | Carried-over action item |
+| 24-hour burn-in (printer on + camera streaming) | Reliability | Meetings 8 & 10 Dec | Open / related | `{TBD}` | ~19 h reachability observed — encouraging; formal burn-in still open |
+
+## How to use this page
+
+1. Add new items as they appear in meetings or chat.
+2. Estimate Effort as a team (hours or rough size) against weekly capacity.
+3. Keep high-level phase status on [Timeline](Timeline); keep detail here.

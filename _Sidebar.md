@@ -4,6 +4,7 @@
 - [Project Goals](Project-Goals)
 - [Contacts and Roles](Contacts-and-Roles)
 - [Timeline](Timeline)
+- [Bringup](Bringup)
 - [Meeting Notes](Meeting-Notes)
 - [How We Work](How-We-Work)
 - [TEMPLATE](TEMPLATE)

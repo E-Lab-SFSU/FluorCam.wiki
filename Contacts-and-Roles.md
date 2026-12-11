@@ -10,7 +10,7 @@ People and role **definitions** live here. Roles are **not assigned** permanentl
 | Nehemiah Nishi Setiawan | `{AFFILIATION}` | `{CONTACT}` | |
 | Brent Thorne | `{AFFILIATION}` | `{CONTACT}` | |
 
-Channels: `{CHANNELS}`
+Channels: Microsoft Teams (Discord or Slack may replace Teams later)
 
 ## Rotating roles
 

@@ -14,12 +14,13 @@ This wiki follows the open-research collaboration template. **Structure is sugge
 
 | Page | Why |
 |------|-----|
-| Home | Overview and links |
-| Project Goals | Problem, aims, scope (stubs) |
-| Contacts and Roles | Roster + rotating role catalog (unassigned) |
-| Timeline | Roadmap shell |
+| Home | Overview, standing meetings, links (partially filled from team chat) |
+| Project Goals | Logging/health near-term aim filled from team chat; longer-term still stubby |
+| Contacts and Roles | Roster + rotating role catalog (unassigned); Teams channel noted |
+| Timeline | Near-term logging + bringup phases (no invented dates) |
+| Bringup | Enumerated bringup backlog; Effort left `{TBD}` for team estimates |
 | Meeting Notes (+ dated pages) | Index and published minutes |
-| How We Work | Rotation and light habits |
+| How We Work | Rotation, meetings, Teams, ~5 h/member/week capacity |
 | TEMPLATE | This page |
 | `_Sidebar` | Nav matching generated pages |
 
@@ -28,7 +29,7 @@ This wiki follows the open-research collaboration template. **Structure is sugge
 - Team Charter
 - Spiral / cycle log
 - Definition of Done
-- Instrument add-ons (BOM, calibration, protocols, assembly)
+- Instrument add-ons beyond Bringup (full BOM, calibration, protocols, assembly)
 
 Add any of these when they earn a place.
 
