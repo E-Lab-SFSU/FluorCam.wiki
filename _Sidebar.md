@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Project Goals](Project-Goals)
+- [Campaign-Health-Logging](Campaign-Health-Logging)
 - [Contacts and Roles](Contacts-and-Roles)
 - [Timeline](Timeline)
 - [Bringup](Bringup)

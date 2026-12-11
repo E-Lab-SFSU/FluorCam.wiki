@@ -6,29 +6,36 @@ FluorCam is an automated fluorescent imaging instrument on a 3D-printer motion s
 
 ## Aims
 
-- Stand up **system log and health monitoring** for the instrument.
-- Collect easy-to-plot temperatures from the printer (bed and head), Raspberry Pi, and camera (presumed available).
-- Record **instrument uptime** and other easy lifts that help us see stability over time.
+- Stand up **system log and health monitoring** for the instrument ([Campaign-Health-Logging](Campaign-Health-Logging)).
+- Collect easy-to-plot temperatures from the gantry (bed and head via Moonraker), Raspberry Pi gateway, and camera when available.
+- Record **instrument uptime** and network/reset events so stability is visible between sessions.
+- Publish run artifacts under **`data/campaigns/health-logging/`** in git so all members can review with `git pull` (no Connect required for review). Teams stays coordination-only.
 - Continue basic hardware/software bringup so imaging and motion become usable (see [Bringup](Bringup)).
 
 ## Success criteria
 
-- Temperature and uptime (and similar easy signals) are collected and can be plotted.
+- Temperature and uptime (and similar easy signals) are collected as JSONL and can be plotted.
+- Every member can open the latest published run under `data/campaigns/health-logging/runs/` after `git pull`.
 - The team can tell whether the instrument stayed healthy between lab sessions without relying only on ad-hoc checks.
 - `{SUCCESS_CRITERIA_LONGER_TERM}`
 
 ## First useful outcome (MVP)
 
-A minimal logging / health path that records printer bed/head temps, Pi (and presumed camera) temps where available, and instrument uptime — enough to plot and review after multi-hour runs.
+A minimal logging / health path that records gantry bed/head temps, Pi (and camera when available) temps, and instrument uptime — enough to plot and review after multi-hour runs, with artifacts in git `data/`.
 
 ## In scope
 
-- System log and health monitoring
-- Temp collection (printer bed/head, RPi, camera if available)
-- Uptime and other easy-lift telemetry
+- System log and health monitoring (Campaign 1)
+- Temp collection (gantry heaters, RPi, camera if available)
+- Uptime, network, and reset event telemetry
+- Append-only JSONL on the gateway; offline plot; git publish under structured `data/`
+- Documented git-pull deploy to the gateway
 - Basic bringup work tracked on [Bringup](Bringup)
 
 ## Out of scope
 
 - Full science imaging pipeline and publication workflow: `{OUT_OF_SCOPE_DETAIL}`
-- Invented logging architecture or stack choices until the team picks them
+- Microsoft Teams / OneDrive as a data path
+- Committing raw/processed imaging stacks to GitHub (future campaigns: metadata only)
+- Prometheus/Grafana or a live gateway dashboard as MVP (dashboard is Campaign 1 stretch only)
+- GitHub Actions push-to-Pi CI/CD this campaign

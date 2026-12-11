@@ -4,7 +4,7 @@ A version of [StentorCam](https://github.com/E-Lab-SFSU/StentorCam) that makes u
 
 **Working title:** `{WORKING_TITLE}`
 
-**Near-term aim:** System log and health monitoring (temps, uptime, easy lifts). See [Project Goals](Project-Goals).
+**Near-term aim:** Campaign 1 — system log and health monitoring (temps, uptime, git `data/` publish). See [Campaign-Health-Logging](Campaign-Health-Logging) and [Project Goals](Project-Goals).
 
 ## Contacts
 
@@ -23,6 +23,7 @@ Coordination: Microsoft Teams (see [How We Work](How-We-Work)).
 ## Key pages
 
 - [Project Goals](Project-Goals)
+- [Campaign-Health-Logging](Campaign-Health-Logging)
 - [Contacts and Roles](Contacts-and-Roles)
 - [Timeline](Timeline)
 - [Bringup](Bringup)

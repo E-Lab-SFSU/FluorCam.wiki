@@ -4,7 +4,7 @@ Growing list of basic instrument bringup work. Enumerated from team chat and [me
 
 | Item | Area | Source | Status | Effort | Notes |
 |------|------|--------|--------|--------|-------|
-| System log and health monitoring | Software | Team chat | Near-term goal | `{TBD}` | Temps (bed/head, Pi, camera presumed), uptime, easy lifts; see [Project Goals](Project-Goals) |
+| System log and health monitoring | Software | Team chat | Campaign 1 in progress | `{TBD}` | [Campaign-Health-Logging](Campaign-Health-Logging); JSONL + git `data/` publish + deploy doc |
 | Objective lens | Optics / hardware | Meeting 10 Dec; team chat | Needed | `{TBD}` | Without lens, camera cannot resolve an image |
 | Lighting | Optics / hardware | Meeting 8 Dec; team chat | Inventory started | `{TBD}` | Assorted LEDs, deep-red LEDs, LED driver PSUs cataloged |
 | Camera / lighting mounts | Hardware / design | Meetings 8 & 10 Dec; team chat | Redesign needed | `{TBD}` | Flats-based / modular mount; longer filter mount; swap filters, lenses, gratings, polarizers |

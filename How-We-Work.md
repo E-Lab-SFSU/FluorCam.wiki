@@ -24,8 +24,9 @@ Aim for about **5 hours per team member per week**. (One member spent ~10 hours 
 
 ## Channels
 
-- Day-to-day coordination: **Microsoft Teams** (working for now).
+- Day-to-day coordination: **Microsoft Teams** (working for now). Coordination only — **never** instrument dataflow (no Teams/OneDrive file drops for health or imaging).
 - Discord or Slack may replace Teams later if the team chooses.
+- Campaign 1 health artifacts: git **`data/campaigns/health-logging/runs/`** after `git pull`. See [Campaign-Health-Logging](Campaign-Health-Logging).
 
 ## Issues and reviews
 
