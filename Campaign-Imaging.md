@@ -58,6 +58,6 @@ Aim for mid-range mean (not stuck at 0 or 255). Default `--exposure-us 50000` / 
 
 ## Out of scope (for now)
 
-- Full fluorescent science pipeline (later phase of this campaign)
+- Full fluorescence science pipeline (later phase of this campaign)
 - Objective lens and modular mounts (tracked on [Bringup](Bringup))
 - Committing large `raw/` / `processed/` trees (gitignored; metadata only)

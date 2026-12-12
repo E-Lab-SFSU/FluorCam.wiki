@@ -1,10 +1,23 @@
 # Project Goals
 
+## Primary objective
+
+Develop a fluorescence-capable version of StentorCam that excites target fluorophores and captures their emitted light with high signal-to-noise ratio using a sensitive astronomy camera.
+
+## Core technical goals
+
+- **Targeted excitation:** Deliver controlled, wavelength-specific excitation light (e.g., via LEDs or filtered sources) matched to the absorption band of the target fluorophore rather than broadband illumination.
+- **Spectral separation and signal purity:** Use optical filtering (excitation/emission filters and/or dichroic optics) to exploit the Stokes shift—transmitting the longer-wavelength fluorescence emission while rejecting intense scattered excitation light and stray background.
+- **Low-light emission capture:** Leverage the high sensitivity, low noise, and linear dynamic range of an astronomy-grade imaging sensor (CCD/CMOS) to resolve faint biological fluorescence signals.
+- **StentorCam compatibility:** Maintain the accessible, modular architecture of the StentorCam platform while adapting its optics, light-tightness, and acquisition workflow for fluorescence imaging.
+
 ## Problem
 
-FluorCam is an automated fluorescent imaging instrument on a 3D-printer motion stage. The bench can stay reachable for long stretches (recently ~19 hours), but we still lack continuous visibility into system health. Without logs and basic telemetry, bringup and debugging stay anecdotal. Camera control must also prove first photons before science imaging.
+FluorCam is an automated fluorescence imaging instrument on a 3D-printer motion stage. The bench can stay reachable for long stretches (recently ~19 hours), but we still lack continuous visibility into system health. Without logs and basic telemetry, bringup and debugging stay anecdotal. Camera control must also prove first photons before science imaging.
 
 ## Aims
+
+Near-term campaigns serve the primary fluorescence-imaging objective above.
 
 - Stand up **system log and health monitoring** for the instrument ([Campaign-Health-Logging](Campaign-Health-Logging)) — **Campaign 1**.
 - Collect easy-to-plot temperatures from the gantry (bed and head via Moonraker), Raspberry Pi gateway, and camera when available.

@@ -1,6 +1,6 @@
 # FluorCam
 
-A version of [StentorCam](https://github.com/E-Lab-SFSU/StentorCam) that makes use of fluorescent lighting. Part of the [E-Lab-SFSU](https://github.com/E-Lab-SFSU) open research lab at SFSU.
+A fluorescence-imaging adaptation of [StentorCam](https://github.com/E-Lab-SFSU/StentorCam) using targeted excitation and a high-sensitivity astronomy camera to capture emission. Part of the [E-Lab-SFSU](https://github.com/E-Lab-SFSU) open research lab at SFSU.
 
 **Working title:** `{WORKING_TITLE}`
 
