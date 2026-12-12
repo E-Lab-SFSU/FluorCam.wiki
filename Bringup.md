@@ -4,7 +4,8 @@ Growing list of basic instrument bringup work. Enumerated from team chat and [me
 
 | Item | Area | Source | Status | Effort | Notes |
 |------|------|--------|--------|--------|-------|
-| System log and health monitoring | Software | Team chat | Campaign 1 in progress | `{TBD}` | [Campaign-Health-Logging](Campaign-Health-Logging); JSONL + git `data/` publish + deploy doc |
+| System log and health monitoring | Software | Team chat; meeting 11 Dec | Campaign 1 deployed / first run published | `{TBD}` | [Campaign-Health-Logging](Campaign-Health-Logging); run `2026-12-12-0014` |
+| Camera first-light (SDK + non-saturated grab) | Software | Meeting 11 Dec | Campaign 2 first photons done | `{TBD}` | [Campaign-Camera-First-Light](Campaign-Camera-First-Light); low exposure/gain required under room light |
 | Objective lens | Optics / hardware | Meeting 10 Dec; team chat | Needed | `{TBD}` | Without lens, camera cannot resolve an image |
 | Lighting | Optics / hardware | Meeting 8 Dec; team chat | Inventory started | `{TBD}` | Assorted LEDs, deep-red LEDs, LED driver PSUs cataloged |
 | Camera / lighting mounts | Hardware / design | Meetings 8 & 10 Dec; team chat | Redesign needed | `{TBD}` | Flats-based / modular mount; longer filter mount; swap filters, lenses, gratings, polarizers |
@@ -12,7 +13,7 @@ Growing list of basic instrument bringup work. Enumerated from team chat and [me
 | Power strip | Power / lab | Team chat | Needed | `{TBD}` | |
 | Powered USB hub | Power | Meeting 10 Dec; team chat | Needed | `{TBD}` | Stable bus power for peripherals |
 | Z-axis limit switch | Hardware | Meeting 8 Dec | Needed | `{TBD}` | Physical hard stop after nozzle/limit removal |
-| Camera control | Software | Team chat | Needed | `{TBD}` | |
+| Camera control | Software | Team chat; meeting 11 Dec | First-light path working; expand later | `{TBD}` | SDK install + `grab-mean`; see Campaign 2 |
 | Image processing | Software | Team chat | Needed | `{TBD}` | |
 | Gantry control | Software / motion | Team chat | Needed | `{TBD}` | Pi reaches Sovol SV08; fuller control TBD |
 | Sovol SV08 idle-crash triage | Hardware / reliability | Meetings 8 & 10 Dec | Open | `{TBD}` | Carried-over action item |

@@ -4,6 +4,8 @@ Near-term campaign to collect instrument health (temps, uptime/reset events, net
 
 Tech design: [docs/health-logging.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/health-logging.md) · Deploy: [docs/deploy-gateway.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/deploy-gateway.md) · Data: [data/campaigns/health-logging/](https://github.com/E-Lab-SFSU/FluorCam/tree/main/data/campaigns/health-logging) · Instrument: [instrument/](https://github.com/E-Lab-SFSU/FluorCam/tree/main/instrument)
 
+Related: [Campaign 2 — Camera first-light](Campaign-Camera-First-Light) (started same session, 11 Dec 2026).
+
 ## Goals
 
 - Record temperatures from every available source (gateway Pi, gantry heaters via Moonraker, SPI-XI host if present, camera if SDK exposes temp).
@@ -19,28 +21,30 @@ Microsoft Teams is for **coordination only** — never for instrument dataflow.
 |------|-----|-----|
 | Review health (temps, uptime, network) | **All members** | `git pull` → `data/campaigns/health-logging/runs/<stamp>/` (`manifest.json`, `health.jsonl`, `plot.png`, `SUMMARY.md`) |
 | Deploy / restart collector, live debug | Connect-holder **or** anyone on lab router LAN | [deploy-gateway.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/deploy-gateway.md) |
+| Push published runs from gateway | Operators with shared git credentials on the Pi | `health sync --prepare` then `git push` (see [Meeting-Notes-2026-12-11](Meeting-Notes-2026-12-11)) |
 | Remote shell without being in lab | Connect-holder today | Ops: invite remaining members to the same Pi Connect device |
 | Edit code / run unit tests | All members | GitHub; `pytest` on a laptop (no Pi required) |
 
-## Ops actions (parallel)
+## Ops actions
 
 | Action | Status | Notes |
 |--------|--------|-------|
 | Invite all members to Raspberry Pi Connect on gateway | `{TODO}` | Improves deploy/debug; **not** required for campaign review |
-| Run `python -m health validate` on gateway (all required sensors PASS) | `{TODO}` | Before enabling collector; deploy script runs this |
-| First end-to-end deploy via `scripts/deploy-gateway-health.sh` | `{TODO}` | Lab LAN or Connect-holder; aborts if validate fails |
-| Publish first multi-hour run under `data/campaigns/health-logging/runs/` | `{TODO}` | `health sync --prepare` then commit + push |
+| Run `python -m health validate` on gateway (all required sensors PASS) | Done | Deploy script runs validate; used for first deploy |
+| First end-to-end deploy via `scripts/deploy-gateway-health.sh` | Done | 11 Dec 2026 session |
+| Publish first multi-hour run under `data/campaigns/health-logging/runs/` | Done | `2026-12-12-0014` (902 records; 11–12 Dec UTC) |
+| Shared key so Nehemiah can push from gateway | Done | Meeting 11 Dec |
 | Non-Connect member confirms they can open a run after `git pull` | `{TODO}` | Campaign access check |
 
 ## Phases
 
 | Phase | Scope | Status |
 |-------|-------|--------|
-| 0 | Wiki + docs + package scaffold + deploy doc/script | Done in repo |
-| 1 | Sensor probes + validation tests | Done in repo (unit); live markers for bench |
-| 2 | Uptime / reset / network events | Done in repo |
-| 3 | Continuous collector + proven deploy | Code + deploy script ready; **ops: run once on gateway** |
-| 4 | Plot + git `data/` publish; campaign DoD | Code ready; **ops: first multi-hour publish** |
+| 0 | Wiki + docs + package scaffold + deploy doc/script | Done |
+| 1 | Sensor probes + validation tests | Done (unit); live markers for bench |
+| 2 | Uptime / reset / network events | Done |
+| 3 | Continuous collector + proven deploy | Done — collector deployed on gateway |
+| 4 | Plot + git `data/` publish; campaign DoD | Done — first run published (`2026-12-12-0014`) |
 | 5 (stretch) | Static HTML dashboard (`python -m health dashboard`) | Implemented (stretch) |
 
 ## Definition of Done (core)

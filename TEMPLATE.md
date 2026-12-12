@@ -19,6 +19,7 @@ This wiki follows the open-research collaboration template. **Structure is sugge
 | Contacts and Roles | Roster + rotating role catalog (unassigned); Teams channel noted |
 | Timeline | Near-term logging + bringup phases (no invented dates) |
 | Campaign-Health-Logging | Campaign 1 status, access/deploy, sensor inventory |
+| Campaign-Camera-First-Light | Campaign 2 first-light (SDK, grab, small preview publish) |
 | Bringup | Enumerated bringup backlog; Effort left `{TBD}` for team estimates |
 | Meeting Notes (+ dated pages) | Index and published minutes |
 | How We Work | Rotation, meetings, Teams, ~5 h/member/week capacity |

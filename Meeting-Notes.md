@@ -6,3 +6,4 @@ Index of published meeting minutes. Draft under `local/raw/meeting_notes/` if ne
 |------|----------|-----------|------|
 | 8 December 2026 | Science Building, Room 108 | Kevin Son Le, Nehemiah Nishi Setiawan, Brent Thorne | [Meeting-Notes-2026-12-08](Meeting-Notes-2026-12-08) |
 | 10 December 2026 | Science Building, Room 108 | Brent Thorne, Nehemiah Nishi Setiawan | [Meeting-Notes-2026-12-10](Meeting-Notes-2026-12-10) |
+| 11 December 2026 | Zoom (~2.5 h; RoboCam canceled) | Brent Thorne, Nehemiah Nishi Setiawan | [Meeting-Notes-2026-12-11](Meeting-Notes-2026-12-11) |
