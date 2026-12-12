@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Project Goals](Project-Goals)
 - [Campaign-Health-Logging](Campaign-Health-Logging)
-- [Campaign-Camera-First-Light](Campaign-Camera-First-Light)
+- [Campaign-Imaging](Campaign-Imaging)
 - [Contacts and Roles](Contacts-and-Roles)
 - [Timeline](Timeline)
 - [Bringup](Bringup)

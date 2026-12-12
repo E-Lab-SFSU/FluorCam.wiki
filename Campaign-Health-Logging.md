@@ -4,7 +4,7 @@ Near-term campaign to collect instrument health (temps, uptime/reset events, net
 
 Tech design: [docs/health-logging.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/health-logging.md) · Deploy: [docs/deploy-gateway.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/deploy-gateway.md) · Data: [data/campaigns/health-logging/](https://github.com/E-Lab-SFSU/FluorCam/tree/main/data/campaigns/health-logging) · Instrument: [instrument/](https://github.com/E-Lab-SFSU/FluorCam/tree/main/instrument)
 
-Related: [Campaign 2 — Camera first-light](Campaign-Camera-First-Light) (started same session, 11 Dec 2026).
+Related: [Campaign 2 — Imaging](Campaign-Imaging) (first-light phase started same session, 11 Dec 2026).
 
 ## Goals
 

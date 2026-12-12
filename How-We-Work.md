@@ -30,7 +30,7 @@ Aim for about **5 hours per team member per week**. (One member spent ~10 hours 
 - Discord or Slack may replace Teams later if the team chooses.
 - Campaign artifacts after `git pull`:
   - Campaign 1: `data/campaigns/health-logging/runs/` — [Campaign-Health-Logging](Campaign-Health-Logging)
-  - Campaign 2: `data/campaigns/camera-first-light/runs/` — [Campaign-Camera-First-Light](Campaign-Camera-First-Light)
+  - Campaign 2: `data/campaigns/imaging/runs/` — [Campaign-Imaging](Campaign-Imaging)
 
 ## Issues and reviews
 
