@@ -7,7 +7,7 @@ People and role **definitions** live here. Roles are **not assigned** permanentl
 | Name | Affiliation | Contact | Notes |
 |------|-------------|---------|-------|
 | Kevin Son Le | `{AFFILIATION}` | `{CONTACT}` | |
-| Nehemiah Nishi Setiawan | `{AFFILIATION}` | `{CONTACT}` | Lab / ops: parts & materials requisitioning (standing coverage, 11 Dec 2026) |
+| Nehemiah Nishi Setiawan | `{AFFILIATION}` | nehemiahsetiawan@gmail.com | Lab / ops: parts & materials requisitioning (standing coverage, 11 Dec 2026) |
 | Brent Thorne | `{AFFILIATION}` | `{CONTACT}` | |
 
 Channels: Microsoft Teams (Discord or Slack may replace Teams later)
