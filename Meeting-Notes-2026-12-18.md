@@ -11,6 +11,7 @@
 * `{TBD}`
 
 ## Observations & Issues
+* **No shared access to the gateway:** Raspberry Pi Connect free tier allows only one user, so the team cannot publish the latest health run (over a week of data on the device; last published run ends 16 Dec). Need a backchannel into the device.
 * `{TBD}`
 
 ## Hardware & Design Backlog
@@ -18,4 +19,5 @@
 
 ## Action Items / Next Steps
 * **Kevin:** Push the camera mount CAD files to git (`instrument/cad/camera-mount/`) — carried from 17 Dec.
-* **Team / Open:** `{TBD}`
+* **Team / Open:** Choose and set up a multi-user remote access path (backchannel) to the gateway; then publish the latest health run.
+* `{TBD}`
