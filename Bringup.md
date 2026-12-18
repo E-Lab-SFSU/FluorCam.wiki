@@ -16,8 +16,8 @@ Growing list of basic instrument bringup work. Enumerated from team chat and [me
 | Camera control | Software | Team chat; meeting 11 Dec | First-light path working; expand later | `{TBD}` | SDK install + `grab-mean`; see [Campaign-Imaging](Campaign-Imaging) |
 | Image processing | Software | Team chat | Needed | `{TBD}` | |
 | Gantry control | Software / motion | Team chat | Needed | `{TBD}` | Pi reaches Sovol SV08; fuller control TBD |
-| Sovol SV08 idle-crash triage | Hardware / reliability | Meetings 8 & 10 Dec | Open | `{TBD}` | Carried-over action item |
-| 24-hour burn-in (printer on + camera streaming) | Reliability | Meetings 8 & 10 Dec | Open / related | `{TBD}` | ~19 h reachability observed — encouraging; formal burn-in still open |
+| Sovol SV08 idle-crash triage | Hardware / reliability | Meetings 8 & 10 Dec | Closed (18 Dec 2026) | `{TBD}` | No crash in ~98 h of logging: Klipper `ready` throughout, single boot (run `2026-12-16-0031`) |
+| 24-hour burn-in (printer on + camera streaming) | Reliability | Meetings 8 & 10 Dec | Closed (18 Dec 2026) | `{TBD}` | ~98 h continuous health logging, 11–16 Dec UTC (run `2026-12-16-0031`); max sample gap 63 s. Camera checked for USB presence only, not frame streaming |
 
 ## How to use this page
 

@@ -6,6 +6,8 @@
 > Placeholder. Detailed notes to be added after the meeting. Potluck contribution: charcuterie board.
 
 ## Done
+* **24-hour burn-in — closed:** Over a week of Sovol temperature logging; published run `2026-12-16-0031` covers ~98 h (11–16 Dec UTC) continuously, max sample gap 63 s. Camera monitored for USB presence only, not frame streaming.
+* **SV08 idle-crash triage — closed:** No crash over the same window (Klipper `ready` throughout, single gateway boot).
 * `{TBD}`
 
 ## Observations & Issues
