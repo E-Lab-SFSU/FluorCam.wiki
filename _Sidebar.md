@@ -8,5 +8,6 @@
 - [Timeline](Timeline)
 - [Bringup](Bringup)
 - [Meeting Notes](Meeting-Notes)
+- [Progress Updates](Progress-Updates)
 - [How We Work](How-We-Work)
 - [TEMPLATE](TEMPLATE)
