@@ -6,7 +6,7 @@ Growing list of basic instrument bringup work. Enumerated from team chat and [me
 |------|------|--------|--------|--------|-------|
 | System log and health monitoring | Software | Team chat; meeting 11 Dec | Campaign 1 deployed / first run published | `{TBD}` | [Campaign-Health-Logging](Campaign-Health-Logging); run `2026-12-12-0014` |
 | Camera first-light (SDK + non-saturated grab) | Software | Meeting 11 Dec | Campaign 2 imaging — first-light done | `{TBD}` | [Campaign-Imaging](Campaign-Imaging); low exposure/gain required under room light |
-| Objective lens | Optics / hardware | Meeting 10 Dec; team chat | Needed | `{TBD}` | Without lens, camera cannot resolve an image |
+| Objective lens | Optics / hardware | Meetings 10 & 18 Dec; team chat | Testing (18 Dec 2026) | `{TBD}` | Without lens, camera cannot resolve an image. Unmarked lab lens tested 18 Dec: almost in focus at ~25 cm at f/22 (smallest aperture); 12 mm FA lens (1/1.2″ format, matches IMX585) on hand to try; want a much shorter working distance for low light ([notes](Meeting-Notes-2026-12-18)) |
 | Lighting | Optics / hardware | Meeting 8 Dec; team chat | Inventory started | `{TBD}` | Assorted LEDs, deep-red LEDs, LED driver PSUs cataloged |
 | Camera / lighting mounts | Hardware / design | Meetings 8 & 10 Dec; team chat | Redesign needed | `{TBD}` | Flats-based / modular mount; longer filter mount; swap filters, lenses, gratings, polarizers |
 | Camera power supply (12V 3A) | Power | Meeting 10 Dec; team chat | Needed | `{TBD}` | Replace current 2A supply |
