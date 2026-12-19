@@ -5,6 +5,7 @@
 **Absent:** Kevin Son Le (excused for finals)  
 
 ## Done
+* **USB Wi-Fi fix:** A network-management configuration issue had left the Raspberry Pi 5's built-in network interfaces (Ethernet and Wi-Fi) unusable. With a USB Wi-Fi adapter as the uplink, we reached the Pi remotely and reconfigured them. Runbook: [docs/pi-network.md § eth0 unmanaged (Bookworm)](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/pi-network.md#eth0-unmanaged-bookworm).
 * **Network Configuration:** Configured both built-in Ethernet (direct link to Sovol SV08) and Wi-Fi on the Raspberry Pi 5. Hardened link management and disabled sleep/power-saving modes.
 * **System Integration:** Connected and nominally verified the full bench setup before leaving the lab: Raspberry Pi 5, Wi-Fi uplink, Ethernet link to printer, Sovol SV08 printer, and camera.
 * **Sensor Baseline Setup:** Positioned the camera's shipping box beneath the sensor to serve as a high-contrast target for measuring color/intensity changes during XY gantry movement (in the absence of an objective lens).
