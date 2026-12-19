@@ -6,7 +6,7 @@
 Potluck contribution: charcuterie board.
 
 ## Done
-* **24-hour burn-in — closed:** Over a week of Sovol temperature logging; published run `2026-12-16-0031` covers ~98 h (11–16 Dec UTC) continuously, max sample gap 63 s. Camera monitored for USB presence only, not frame streaming.
+* **24-hour burn-in — closed:** Over a week of Sovol temperature logging; published run `2026-12-16-0031` covers ~98 h (11–16 Dec UTC) continuously; longest gap between sample cycles 65 s (first noted as 63 s, which is the longest gap between any two records, whatever their source). Camera monitored for USB presence only, not frame streaming.
 * **SV08 idle-crash triage — closed:** No crash over the same window (Klipper `ready` throughout, single gateway boot).
 * **First objective-lens test:** Picked an objective lens from the lab, somewhat at random, and installed it in the camera holder. With the aperture at f/22 and the lens about 25 cm from the calibration target, the calibration image *almost* came into focus.
 * **Calibration target:** Commonlands "36 FocusCard", a radial-spoke (Siemens star) focus card.
