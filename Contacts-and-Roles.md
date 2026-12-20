@@ -9,6 +9,7 @@ People and role **definitions** live here. Roles are **not assigned** permanentl
 | Kevin Son Le | `{AFFILIATION}` | `{CONTACT}` | |
 | Nehemiah Nishi Setiawan | `{AFFILIATION}` | nehemiahsetiawan@gmail.com | Lab / ops: parts & materials requisitioning (standing coverage, 11 Dec 2026) |
 | Brent Thorne | `{AFFILIATION}` | `{CONTACT}` | |
+| Dr. Raymond Esquerra ("Ray") | `{AFFILIATION}` | Team chat | Defined the sample (GFP-tagged *Drosophila* eggs) and the v1 optics baseline; arranging the GFP test plate (19 Dec 2026) |
 
 Channels: Microsoft Teams (Discord or Slack may replace Teams later)
 

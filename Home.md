@@ -1,10 +1,10 @@
 # FluorCam
 
-A fluorescence-imaging adaptation of [StentorCam](https://github.com/E-Lab-SFSU/StentorCam) using targeted excitation and a high-sensitivity astronomy camera to capture emission. Part of the [E-Lab-SFSU](https://github.com/E-Lab-SFSU) open research lab at SFSU.
+FluorCam v2: a fluorescence-imaging adaptation of [StentorCam](https://github.com/E-Lab-SFSU/StentorCam) for imaging GFP-tagged *Drosophila* eggs, using targeted excitation and a high-sensitivity astronomy camera to capture GFP emission. Part of the [E-Lab-SFSU](https://github.com/E-Lab-SFSU) open research lab at SFSU.
 
 **Working title:** `{WORKING_TITLE}`
 
-**Near-term aim:** Campaign 1 health logging is deployed with a first published run; Campaign 2 imaging has first-light (sub-saturation photons). Continue hardware bringup (optics, power, mounts). See [Campaign-Health-Logging](Campaign-Health-Logging), [Campaign-Imaging](Campaign-Imaging), and [Project Goals](Project-Goals).
+**Near-term aim:** Campaign 1 health logging is deployed with a first published run; Campaign 2 imaging has first-light (sub-saturation photons). Choose excitation and emission optics for GFP and tune them on the GFP test plate. Continue hardware bringup (optics, power, mounts). See [Campaign-Health-Logging](Campaign-Health-Logging), [Campaign-Imaging](Campaign-Imaging), and [Project Goals](Project-Goals).
 
 ## Contacts
 
