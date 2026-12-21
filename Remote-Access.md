@@ -2,7 +2,7 @@
 
 How we reach the instrument from outside the lab, and how to give each person the access they need. Written for FluorCam members and for other RoboCam teams setting up their own instruments.
 
-**Status (21 Dec 2026):** Admin access over Tailscale works. Development, operation, and observation levels are still to be defined (`{TBD}` below).
+**Status (21 Dec 2026):** Admin access over Tailscale SSH works. Development, operation, and observation levels are still to be defined (`{TBD}` below). A broad per-user rule to `autogroup:tagged` is still in place and is to be revisited (see Do not).
 
 ## How we got here
 
@@ -48,7 +48,7 @@ Steps from Nehemiah's walkthrough, 21 Dec 2026.
 4. **Tag the instrument.** Network → Machines → ⋯ next to the device → **Edit ACL tags** → add the tag → Save.
 5. **Connect.** From a member's machine on the tailnet: `ssh robocam@robocam` (user@machine-name), or use **SSH…** next to the machine in the admin console for a browser shell.
 
-**Note:** Tailscale SSH must be enabled on the device for these rules to apply (`sudo tailscale set --ssh`). The FluorCam code repo's [docs/pi-network.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/pi-network.md#remote-access-for-the-team-tailscale) instead uses plain OpenSSH with keys over Tailscale; the team has not yet chosen between them.
+**Why Tailscale SSH:** we use Tailscale's own SSH rather than OpenSSH with keys over Tailscale because it was simplest: access follows the Tailscale account, so no keys are copied to the instrument and removing a user ends their access at once. It must be enabled on the device for these rules to apply (`sudo tailscale up --ssh`, or `sudo tailscale set --ssh` on a device already joined). Keep Tailscale updated, since Tailscale SSH has had security bugs. Gateway-side reference: [docs/pi-network.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/pi-network.md#remote-access-for-the-team-tailscale).
 
 ## Onboarding a team member
 

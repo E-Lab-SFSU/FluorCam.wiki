@@ -19,7 +19,7 @@
   | `autogroup:admin` | `tag:robocam` | `autogroup:nonroot`, `root` | On |
 
   The second rule reaches *every* tagged device, not only `tag:robocam`. Narrow it to `tag:robocam`, or drop it now that the admin rule covers Brent.
-* **Differs from the plan in the code repo:** [docs/pi-network.md § Remote access for the team](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/pi-network.md#remote-access-for-the-team-tailscale) specifies `tag:gateway`, plain OpenSSH with keys over Tailscale, and **no** Tailscale SSH (`--ssh`). Today's setup uses `tag:robocam` and Tailscale SSH. Pick one and update the other.
+* **Decision: Tailscale SSH.** We used Tailscale's own SSH rather than OpenSSH with keys over Tailscale, because it was simplest: access follows the Tailscale account, with no keys to copy to the gateway. [docs/pi-network.md § Remote access for the team](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/pi-network.md#remote-access-for-the-team-tailscale) now matches (`tag:robocam`, Tailscale SSH).
 * **Browser SSH leaves ephemeral machines:** Using "SSH to machine" from the admin console adds short-lived `tailscale-ssh-console-…` machines to the list. Expected; they expire on their own.
 * **Kevin is the control user:** Kevin's account will test that each policy grants what it should and denies the rest.
 * **Goal:** Four access levels per instrument: administration, development, operation, and observation. Only administration exists so far.
@@ -28,8 +28,7 @@
 * Shared remote access (backchannel): in progress. Admin path works; development, operation, and observation levels still to define.
 
 ## Action Items / Next Steps
-* **Team:** Decide Tailscale SSH vs. OpenSSH-over-Tailscale and one tag name; bring [docs/pi-network.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/pi-network.md#remote-access-for-the-team-tailscale) and [Remote Access](Remote-Access) into agreement.
-* **Nehemiah:** Narrow or remove the Brent → `autogroup:tagged` rule.
+* **Team:** Revisit the broad Brent → `autogroup:tagged` rule: narrow it to `tag:robocam` or remove it.
 * **Nehemiah / Brent:** Invite Kevin to the network as a Member; run the control-user test matrix in [Remote Access § Testing](Remote-Access#testing-with-a-control-user).
 * **Team:** Define the development, operation, and observation levels (who, which Unix user, which ports).
 * **Team:** With shared access working, publish the latest health run (carried from 18 Dec).
