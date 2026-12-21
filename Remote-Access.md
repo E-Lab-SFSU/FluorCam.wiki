@@ -2,7 +2,7 @@
 
 How we reach the instrument from outside the lab, and how to give each person the access they need. Written for FluorCam members and for other RoboCam teams setting up their own instruments.
 
-**Status (21 Dec 2026):** Admin access over Tailscale SSH works. Development, operation, and observation levels are still to be defined (`{TBD}` below). A broad per-user rule to `autogroup:tagged` is still in place and is to be revisited (see Do not).
+**Status (21 Dec 2026):** Admin access over Tailscale SSH works. Development, operation, and observation levels are still to be defined (`{TBD}` below). A broad per-user rule to `autogroup:tagged` is still in place; we ought to narrow it to `tag:robocam` (see Do not).
 
 ## How we got here
 
