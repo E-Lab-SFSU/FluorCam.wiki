@@ -21,6 +21,7 @@ This wiki follows the open-research collaboration template. **Structure is sugge
 | Campaign-Health-Logging | Campaign 1 status, access/deploy, sensor inventory |
 | Campaign-Imaging | Campaign 2 imaging (first-light phase + later bulk) |
 | Bringup | Enumerated bringup backlog; Effort left `{TBD}` for team estimates |
+| Remote Access | Tailscale setup, access levels, onboarding; shareable with other RoboCam teams |
 | Meeting Notes (+ dated pages) | Index and published minutes |
 | How We Work | Rotation, meetings, Teams, ~5 h/member/week capacity |
 | TEMPLATE | This page |

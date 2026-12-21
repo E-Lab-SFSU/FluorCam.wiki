@@ -20,7 +20,7 @@ Growing list of basic instrument bringup work. Enumerated from team chat and [me
 | Image processing | Software | Team chat | Needed | `{TBD}` | |
 | Gantry control | Software / motion | Team chat | Needed | `{TBD}` | Pi reaches Sovol SV08; fuller control TBD |
 | Sovol SV08 idle-crash triage | Hardware / reliability | Meetings 8 & 10 Dec | Closed (18 Dec 2026) | `{TBD}` | No crash in ~98 h of logging: Klipper `ready` throughout, single boot (run `2026-12-16-0031`) |
-| Shared remote access (backchannel) | Software / ops | Meeting 18 Dec | Needed | `{TBD}` | Raspberry Pi Connect free tier allows one user, so others cannot reach the gateway to publish health runs. Need a multi-user path into the device |
+| Shared remote access (backchannel) | Software / ops | Meetings 18 & 21 Dec | In progress (21 Dec 2026) | `{TBD}` | Raspberry Pi Connect free tier allows one user. Tailscale set up 21 Dec: admin SSH to `tag:robocam` works; development, operation, and observation levels to define. See [Remote Access](Remote-Access) |
 | 24-hour burn-in (printer on + camera streaming) | Reliability | Meetings 8 & 10 Dec | Closed (18 Dec 2026) | `{TBD}` | ~98 h continuous health logging, 11–16 Dec UTC (run `2026-12-16-0031`); longest gap between sample cycles 65 s. Camera checked for USB presence only, not frame streaming |
 
 ## How to use this page

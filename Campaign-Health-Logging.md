@@ -22,7 +22,7 @@ Microsoft Teams is for **coordination only** — never for instrument dataflow.
 | Review health (temps, uptime, network) | **All members** | `git pull` → `data/campaigns/health-logging/runs/<stamp>/` (`manifest.json`, `health.jsonl`, `plot.png`, `SUMMARY.md`) |
 | Deploy / restart collector, live debug | Connect-holder **or** anyone on lab router LAN | [deploy-gateway.md](https://github.com/E-Lab-SFSU/FluorCam/blob/main/docs/deploy-gateway.md) |
 | Push published runs from gateway | Operators with shared git credentials on the Pi | `health sync --prepare` then `git push` (see [Meeting-Notes-2026-12-11](Meeting-Notes-2026-12-11)) |
-| Remote shell without being in lab | Connect-holder today | Ops: invite remaining members to the same Pi Connect device |
+| Remote shell without being in lab | Connect-holder; tailnet admins (Tailscale, 21 Dec 2026) | [Remote Access](Remote-Access); other levels `{TBD}` |
 | Edit code / run unit tests | All members | GitHub; `pytest` on a laptop (no Pi required) |
 
 ## Ops actions
