@@ -15,7 +15,7 @@ Growing list of basic instrument bringup work. Enumerated from team chat and [me
 | Camera power supply (12V 3A) | Power | Meeting 10 Dec; team chat | Needed | `{TBD}` | Replace current 2A supply |
 | Power strip | Power / lab | Team chat | Needed | `{TBD}` | |
 | Powered USB hub | Power | Meeting 10 Dec; team chat | Needed | `{TBD}` | Stable bus power for peripherals |
-| Z-axis limit switch | Hardware | Meeting 8 Dec; session 21 Dec | Needed — soon | `{TBD}` | Physical hard stop after nozzle/limit removal. Until then **never home Z** (it homes on the removed print head's probe). Without it, focus heights cannot be recorded or reused |
+| Z-axis limit switch | Hardware | Meeting 8 Dec; session 21 Dec | Needed — soon; plan below | `{TBD}` | Physical hard stop after nozzle/limit removal. Until then **never home Z** (it homes on the removed print head's probe). Without it, focus heights cannot be recorded or reused. See [Z stop plan](#z-stop-plan) |
 | Camera control | Software | Team chat; meeting 11 Dec | First-light path working; expand later | `{TBD}` | SDK install + `grab-mean`; `auto-expose` and `focus-sweep` added 21 Dec; see [Campaign-Imaging](Campaign-Imaging) |
 | Image processing | Software | Team chat | Needed | `{TBD}` | |
 | Gantry control | Software / motion | Team chat | Z only (21 Dec 2026) | `{TBD}` | Pi reaches Sovol SV08 through Moonraker on the link. `focus-sweep` does relative Z moves (never homes, never moves X/Y); fuller control TBD. Klipper config mirrored 21 Dec: `printer.cfg` and all six files it includes are in [instrument/gantry/config/](https://github.com/E-Lab-SFSU/FluorCam/tree/main/instrument/gantry/config). The live files on SPI-XI are authoritative, so re-mirror after editing there ([what is and isn't mirrored](https://github.com/E-Lab-SFSU/FluorCam/tree/main/instrument/gantry#mirrored-config)) |
@@ -23,6 +23,23 @@ Growing list of basic instrument bringup work. Enumerated from team chat and [me
 | Sovol SV08 idle-crash triage | Hardware / reliability | Meetings 8 & 10 Dec | Closed (18 Dec 2026) | `{TBD}` | No crash in ~98 h of logging: Klipper `ready` throughout, single boot (run `2026-12-16-0031`) |
 | Shared remote access (backchannel) | Software / ops | Meetings 18 & 21 Dec | In progress (21 Dec 2026) | `{TBD}` | Raspberry Pi Connect free tier allows one user. Tailscale set up 21 Dec: admin SSH to `tag:robocam` works; development, operation, and observation levels to define. See [Remote Access](Remote-Access) |
 | 24-hour burn-in (printer on + camera streaming) | Reliability | Meetings 8 & 10 Dec | Closed (18 Dec 2026) | `{TBD}` | ~98 h continuous health logging, 11–16 Dec UTC (run `2026-12-16-0031`); longest gap between sample cycles 65 s. Camera checked for USB presence only, not frame streaming |
+
+## Z stop plan
+
+**Why now:** Z has no reference since the print head and its probe came off. Klipper cannot home Z, its Z limits protect nothing, and the 21 Dec focus result ("about 122 mm above the session start") cannot be repeated. Every Z move relies on the operator's envelope.
+
+**Today (from the mirrored [`printer.cfg`](https://github.com/E-Lab-SFSU/FluorCam/blob/main/instrument/gantry/config/printer.cfg)):** `stepper_z` uses `endstop_pin: probe:z_virtual_endstop`. The probe input (`extra_mcu:PB6`) is on the detached toolhead board. `[homing_override]` moves X/Y to the bed centre (X191 Y165) and homes Z downward. `[quad_gantry_level]` also needs that probe.
+
+| Step | What | Decision / owner |
+|------|------|------------------|
+| 1 | Choose the switch and where it mounts | `{TBD}`: mechanical microswitch or optical. Homing **up** to Z max keeps the camera away from the bed and target during homing. Homing down to Z min needs clearance below the lens. |
+| 2 | Choose a free MCU input and wire the switch | `{TBD}`: pick a pin free on the main board or `extra_mcu` |
+| 3 | Edit `printer.cfg` on SPI-XI: `stepper_z` `endstop_pin`, `position_endstop`, and `homing_positive_dir` if homing up. Replace the `[homing_override]` Z branch, which assumes the probe. | Re-mirror into `instrument/gantry/config/` afterwards |
+| 4 | First homing with someone at the e-stop: check the switch state with `QUERY_ENDSTOPS` before any `G28 Z`, then home slowly | Attended only |
+| 5 | Decide gantry levelling: QGL needs a probe. Either fit one or retire QGL and level the four Z motors mechanically. | `{TBD}` |
+| 6 | Use the reference: record the focus height as an absolute Z, set real Klipper Z limits, and let `focus-sweep` keep real homing (it already does when Z is homed) | Repeat the Siemens-star sweep to set the working Z |
+
+**Unblocks:** a repeatable focus height, real soft limits instead of operator envelopes, and unattended runs.
 
 ## How to use this page
 
