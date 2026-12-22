@@ -20,6 +20,7 @@ Microsoft Teams is coordination only — never for frame drops.
 | Phase | Scope | Status |
 |-------|--------|--------|
 | First-light | SDK + non-saturated grab; small preview in git | First photons 11 Dec 2026; formalize `runs/` publish |
+| Focus | Auto exposure + Z focus sweep on the Siemens star | First focus found 21 Dec 2026 ([run](https://github.com/E-Lab-SFSU/FluorCam/tree/main/data/campaigns/imaging/runs/2026-12-22-0049)); needs a Z reference to be repeatable |
 | Later science / bulk | Focused / calibrated imaging; stacks | Not started — `raw/` / `processed/` gitignored |
 
 ## First-light status (11 December 2026)
@@ -32,6 +33,22 @@ Microsoft Teams is coordination only — never for frame drops.
 | Git publish under `imaging/runs/` | In progress | Preview may still be on Pi (`/tmp/fluorcam-*.png`) |
 
 Meeting: [Meeting-Notes-2026-12-11](Meeting-Notes-2026-12-11).
+
+## Focus status (21 December 2026)
+
+First Z focus session, run remotely over Tailscale SSH on ambient light. Published run: [`2026-12-22-0049`](https://github.com/E-Lab-SFSU/FluorCam/tree/main/data/campaigns/imaging/runs/2026-12-22-0049) ([notes](https://github.com/E-Lab-SFSU/FluorCam/blob/main/data/campaigns/imaging/runs/2026-12-22-0049/NOTES.md)).
+
+![Best focus on the Siemens star, 21 Dec 2026 (contrast-stretched)](https://raw.githubusercontent.com/E-Lab-SFSU/FluorCam/main/data/campaigns/imaging/runs/2026-12-22-0049/preview.png)
+
+| Milestone | Status | Notes |
+|-----------|--------|-------|
+| Auto exposure (`auto-expose`) | Done | Holds gain at 210 (HCG, unity gain) and lengthens exposure first. Raises gain only past 5 s. Ambient room light needed 5 s at gain 380–460. |
+| Z focus sweep (`focus-sweep`) | Done | Z only, never homes, operator-set envelope, nozzle heater target must be 0 |
+| Best focus | Found | About **122 mm above the session's starting height**; depth of focus about 4 mm |
+| Light-drift robustness | Fixed | Fading light biased the first score by up to 70%. The score now uses 4×4 binning normalized by contrast² (+3% for 3× less light), and each fine pass is bracketed by a reference measurement for drift. |
+| Repeatable focus height | Blocked | No Z stop, so heights are relative to wherever a session starts ([Bringup](Bringup)) |
+
+Lessons: run sweeps in steady light (ambient light is gone after sunset). The image shifts slightly sideways with Z, so the camera or gantry axis is probably not quite vertical.
 
 ## How to run (gateway)
 
@@ -47,7 +64,19 @@ python3 -m venv ~/fluorcam-data/live/camera-test/venv
   --gain 0 --exposure-us 1000 --save /tmp/fluorcam-1ms.png
 ```
 
-Aim for mid-range mean (not stuck at 0 or 255). Default `--exposure-us 50000` / `--gain 100` overexposes under room light.
+Aim for mid-range mean (not stuck at 0 or 255). Fixed settings depend on the light: 1 ms at gain 0 worked on 11 Dec, while on 21 Dec the defaults gave a near-black frame. Let the camera choose instead:
+
+```bash
+python -m fluorcam_camera auto-expose --save /tmp/ae.png     # prints exposure/gain JSON
+python -m fluorcam_camera grab-mean --auto --save /tmp/f.png  # auto-expose, then grab
+```
+
+Focus sweep (moves the gantry in Z; never homes; read the safety rules in [instrument/camera/](https://github.com/E-Lab-SFSU/FluorCam/tree/main/instrument/camera#focus-sweep-z-on-the-gantry) first):
+
+```bash
+python -m fluorcam_camera focus-sweep --up-mm 20 --down-mm 20 \
+  --out ~/fluorcam-data/live/focus-sweep-$(date +%F)
+```
 
 ## Definition of Done (first-light)
 
