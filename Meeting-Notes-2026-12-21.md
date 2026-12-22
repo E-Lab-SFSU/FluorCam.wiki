@@ -26,6 +26,7 @@
 
 ## Hardware & Design Backlog
 * Shared remote access (backchannel): in progress. Admin path works; development, operation, and observation levels still to define.
+* Z stop (Z-axis limit switch): needed soon. Z has had no reference since the print head and its probe came off, so Z cannot be homed and focus heights cannot be repeated. The afternoon focus session found best focus about 122 mm above that session's starting height ([Campaign-Imaging](Campaign-Imaging)), but that height cannot be reused yet. (Added after the meeting; see the [Z stop plan](Bringup#z-stop-plan).)
 
 ## Action Items / Next Steps
 * **Team:** Narrow the Brent → `autogroup:tagged` rule to `tag:robocam`.
@@ -33,3 +34,4 @@
 * **Team:** Define the development, operation, and observation levels (who, which Unix user, which ports).
 * **Team:** With shared access working, publish the latest health run (carried from 18 Dec).
 * **Team / Open:** Confirm Tailscale is cleared with Ray / campus IT (see docs/pi-network.md).
+* **Team:** Choose the Z stop switch and its mount, and whether to home up or down, per the [Z stop plan](Bringup#z-stop-plan). Until it is fitted, never home Z. (Added after the meeting.)
