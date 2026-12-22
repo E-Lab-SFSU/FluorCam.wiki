@@ -9,6 +9,8 @@
 * **SSH rule for admins:** Added a Tailscale SSH rule: source `autogroup:admin` → destination `tag:robocam`, as user `autogroup:nonroot` or `root`, with check mode **on**. This rule gives Brent remote access to the gateway without Raspberry Pi Connect.
 * **Process written up:** Nehemiah's console walkthrough (screenshots) is the basis of the new [Remote Access](Remote-Access) guide.
 
+* **Nozzle heater locked out:** The print head is detached on the bench but still wired to the toolhead board. In [`printer.cfg`](https://github.com/E-Lab-SFSU/FluorCam/blob/main/instrument/gantry/config/printer.cfg) `[extruder]`, `max_temp` and `min_extrude_temp` are now 50 (were 305 and 150), so Klipper caps the nozzle at 50 °C and refuses extrusion. The original is kept on SPI-XI as `printer-2026-12-21-pre-lockout.cfg`. After the restart, both heaters read target 0, power 0 at room temperature. The lockout was not tested by commanding heat. (Added after the meeting; see [Bringup](Bringup).)
+
 ## Observations & Issues
 * **Policy rules now in place** (Access controls → Policies → Tailscale SSH):
 
@@ -34,4 +36,5 @@
 * **Team:** Define the development, operation, and observation levels (who, which Unix user, which ports).
 * **Team:** With shared access working, publish the latest health run (carried from 18 Dec).
 * **Team / Open:** Confirm Tailscale is cleared with Ray / campus IT (see docs/pi-network.md).
+* **Team:** Decide whether to unplug the nozzle heater cartridge (stronger than the config lockout) and whether to cap the bed heater (`max_temp` still 105). (Added after the meeting.)
 * **Team:** Choose the Z stop switch and its mount, and whether to home up or down, per the [Z stop plan](Bringup#z-stop-plan). Until it is fitted, never home Z. (Added after the meeting.)
