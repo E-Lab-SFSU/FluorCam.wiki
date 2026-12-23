@@ -10,3 +10,4 @@ Index of published meeting minutes. Draft under `local/raw/meeting_notes/` if ne
 | 17 December 2026 | Teams (2:30pm, ~2 h) | Kevin Son Le, Nehemiah Nishi Setiawan, Brent Thorne | [Meeting-Notes-2026-12-17](Meeting-Notes-2026-12-17) |
 | 18 December 2026 | E-Lab potluck; lab session, Science Building, Room 108 | Lab session: Brent Thorne, Nehemiah Nishi Setiawan, Ray, Alexandria, Peter, Keith | [Meeting-Notes-2026-12-18](Meeting-Notes-2026-12-18) |
 | 21 December 2026 | Zoom (10:30am, ~30 min) | Brent Thorne, Nehemiah Nishi Setiawan | [Meeting-Notes-2026-12-21](Meeting-Notes-2026-12-21) |
+| 22 December 2026 | Science Building, Room 108 (1:15pm, ~3.5 h) | Brent Thorne, Nehemiah Nishi Setiawan | [Meeting-Notes-2026-12-22](Meeting-Notes-2026-12-22) |

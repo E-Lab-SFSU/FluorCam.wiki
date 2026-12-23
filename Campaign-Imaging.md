@@ -34,6 +34,10 @@ Microsoft Teams is coordination only — never for frame drops.
 
 Meeting: [Meeting-Notes-2026-12-11](Meeting-Notes-2026-12-11).
 
+## Lens status (22 December 2026)
+
+**The current 75 mm lens is not viable.** It focuses on the bed only near the gantry's maximum Z height. With the card on the well plate, the gantry ran out of headroom and stalled the Z motors. The other lenses tried have not been in focus yet, but the test wasn't a fair one: the camera mount hits the bed first, and a hand-held card was too unsteady. Next is a repeat with the card on a box, starting with the 35 mm lens. Details: [22 December notes](Meeting-Notes-2026-12-22) · [FA 12 mm run](https://github.com/E-Lab-SFSU/FluorCam/tree/main/data/campaigns/imaging/runs/2026-12-22-2230).
+
 ## Focus status (21 December 2026)
 
 First Z focus session, run remotely over Tailscale SSH on ambient light. Published run: [`2026-12-22-0049`](https://github.com/E-Lab-SFSU/FluorCam/tree/main/data/campaigns/imaging/runs/2026-12-22-0049) ([notes](https://github.com/E-Lab-SFSU/FluorCam/blob/main/data/campaigns/imaging/runs/2026-12-22-0049/NOTES.md)).
